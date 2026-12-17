@@ -14,7 +14,7 @@ Defended on December 6, 2023 in front of Stephan Huckemann, Ian Dryden, Aasa Fer
 
 ## Papers
 
-* Elodie Maignant, Tim Conrad, Christoph von Tycowicz.Elodie Maignant, Drisya Dileep, Pablo Delgado-Rodriguez, Pia Nyeng, and Anna
+* Elodie Maignant, Drisya Dileep, Pablo Delgado-Rodriguez, Pia Nyeng, and Anna
 Calissano.
   **Quantifying Pancreatic Network Co-alignment Using Varifold Angles**.
   [pdf](https://arxiv.org/pdf/2612.26886)
