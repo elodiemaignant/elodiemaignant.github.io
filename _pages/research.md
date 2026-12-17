@@ -14,6 +14,11 @@ Defended on December 6, 2023 in front of Stephan Huckemann, Ian Dryden, Aasa Fer
 
 ## Papers
 
+* Elodie Maignant, Tim Conrad, Christoph von Tycowicz.Elodie Maignant, Drisya Dileep, Pablo Delgado-Rodriguez, Pia Nyeng, and Anna
+Calissano.
+  **Quantifying Pancreatic Network Co-alignment Using Varifold Angles**.
+  [pdf](https://arxiv.org/pdf/2612.26886)
+
 * Elodie Maignant, Tim Conrad, Christoph von Tycowicz.
   **VeloTree: Inferring single-cell trajectories from RNA velocity fields with varifold distances**.
   [pdf](https://arxiv.org/pdf/2604.02380v1)
@@ -57,6 +62,10 @@ Defended on December 6, 2023 in front of Stephan Huckemann, Ian Dryden, Aasa Fer
 
 ## Talks
 
+* November 2026 -- **Inferring cell differentiation trees with varifold distances**.
+  [Dual Trimester Program on Geometric Statistics: theory, application, and computation ](https://www.mathematics.uni-bonn.de/him/programs/current-trimester-program/current).
+  HIM, Germany
+
 * June 2026 -- **Varifold metrics for spatial networks**.
   [Math in Aquitaine: A workshop centered around Geometry, Shapes and PDEs](https://sites.google.com/view/shape-workshop/home/previous-editions/2026_aquitaine).
   Bergerac, France
@@ -78,7 +87,7 @@ Defended on December 6, 2023 in front of Stephan Huckemann, Ian Dryden, Aasa Fer
   Città di Castello, Italy.
 
 * February 2025 -- **Geometry of single-cell trajectories**.
-  [Infinite-dimensional Geometry: Theory and Applications](https://www.esi.ac.at/events/t2284/).
+  [Thematic Programme on Infinite-dimensional Geometry: Theory and Applications](https://www.esi.ac.at/events/t2284/).
   ESI, Austria.
 
 * August 2024 -- **Barycentric subspace analysis of networks**.
